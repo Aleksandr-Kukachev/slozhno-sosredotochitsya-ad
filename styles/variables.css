@@ -1,16 +1,16 @@
 :root {
-    color-scheme: dark;
-    --font: 'IBM Plex Mono', monospace;
-    --text-color: #f1b2ce;
-    --heading-color: #ff0070;
-    --accent-color: #ff0070;
-    --hero-color: #db00ff;
-    --decor-color: #ff0070;
-    --decor-text: #000028;
-    --hover-color: rgb(255 0 112 / 0.4);
-    --page-color: #000028;
-    --page-image: url('../images/cover-image-dark.png');
-    --rec-display: inline-flex;
-    --page-padding: 10px;
-    --gap: 20px;
+  color-scheme: dark;
+  --font: 'IBM Plex Mono', monospace;
+  --text-color: #f1b2ce;
+  --heading-color: #ff0070;
+  --accent-color: #ff0070;
+  --hero-color: #db00ff;
+  --decor-color: #ff0070;
+  --decor-text: #000028;
+  --hover-color: rgb(255 0 112 / 0.4);
+  --page-color: #000028;
+  --page-image: url('../images/cover-image-dark.png');
+  --rec-display: inline-flex;
+  --page-padding: 10px;
+  --gap: 20px;
 }
